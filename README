@@ -1,3 +1,38 @@
+Update 2026-12-04
+-----------------
+
+This is Antti Kaihola's fork of unoconv from 2010, and it is no longer
+maintained. Dag merged its fixes into unoconv on 2010-08-08 as
+"Fixes by Antti Kaihola" (commit e40ed05). Use the upstream project instead:
+
+    https://github.com/unoconv/unoconv
+
+Upstream unoconv is now archived as well. Its README recommends the rewrite
+called unoserver, which keeps LibreOffice running as a conversion server.
+
+The code in this fork is Python 2 from the OpenOffice.org 3 era, so it does
+not run on Python 3. For a one-off conversion, LibreOffice needs no helper:
+
+    soffice --headless --convert-to pdf *.odt
+    soffice --headless --convert-to rtf *.odt
+
+Other tools that are useful or similar in operation today:
+
+ + Unoserver, the successor of unoconv
+   https://github.com/unoconv/unoserver/
+
+ + JODConverter, the Java successor of the artofsolving converter below
+   https://github.com/jodconverter/jodconverter
+
+ + Gotenberg, an HTTP API in Docker for converting documents to PDF
+   https://github.com/gotenberg/gotenberg
+
+ + Pandoc, for converting between markup and DOCX, ODT or RTF
+   https://pandoc.org/
+
+The original README follows.
+
+---
 unoconv converts any document format that OpenOffice can import, to any
 document format that OpenOffice can export.
 
